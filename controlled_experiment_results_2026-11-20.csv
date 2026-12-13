@@ -1,0 +1,6 @@
+"Experiment","Activation","Learning_Rate","Epochs","Training_Loss","Validation_Loss","Validation_Accuracy"
+"1. LR = 0.001 (ReLU, 100 ep)","ReLU",0.001,100,0.6845,0.7041,"53.7%"
+"2. LR = 0.01 (ReLU, 100 ep)","ReLU",0.01,100,0.6499,0.6586,"62.96%"
+"3. LR = 0.1 (ReLU, 100 ep)","ReLU",0.1,100,0.5473,0.5639,"74.07%"
+"4. Sigmoid (LR 0.01, 100 ep)","Sigmoid",0.01,100,0.679,0.6675,"59.26%"
+"5. Epochs = 300 (ReLU, LR 0.01)","ReLU",0.01,300,0.6086,0.6118,"62.96%"
